@@ -120,11 +120,6 @@
   },
   "cicNews": {
     "seenIds": [
-      "https://www.cicnews.com/?p=80342",
-      "https://www.cicnews.com/?p=80361",
-      "https://www.cicnews.com/?p=80383",
-      "https://www.cicnews.com/?p=80396",
-      "https://www.cicnews.com/?p=80428",
       "https://www.cicnews.com/?p=80436",
       "https://www.cicnews.com/?p=80456",
       "https://www.cicnews.com/?p=80451",
@@ -319,7 +314,12 @@
       "https://www.cicnews.com/?p=83109",
       "https://www.cicnews.com/?p=83095",
       "https://www.cicnews.com/?p=83086",
-      "https://www.cicnews.com/?p=83077"
+      "https://www.cicnews.com/?p=83077",
+      "https://www.cicnews.com/?p=83164",
+      "https://www.cicnews.com/?p=83148",
+      "https://www.cicnews.com/?p=83122",
+      "https://www.cicnews.com/?p=82929",
+      "https://www.cicnews.com/?p=83062"
     ]
   },
   "parliament": {
@@ -335,7 +335,7 @@
   },
   "pnp": {
     "latest": {
-      "bc": "2026-11-26",
+      "bc": "2026-12-03",
       "ontario": "2026-07-20"
     }
   },
