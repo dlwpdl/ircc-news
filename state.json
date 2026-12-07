@@ -1,6 +1,6 @@
 {
   "expressEntry": {
-    "lastDrawNumber": 456
+    "lastDrawNumber": 457
   },
   "news": {
     "seenIds": [
@@ -120,11 +120,6 @@
   },
   "cicNews": {
     "seenIds": [
-      "https://www.cicnews.com/?p=80418",
-      "https://www.cicnews.com/?p=80507",
-      "https://www.cicnews.com/?p=80494",
-      "https://www.cicnews.com/?p=80525",
-      "https://www.cicnews.com/?p=80539",
       "https://www.cicnews.com/?p=80532",
       "https://www.cicnews.com/?p=80570",
       "https://www.cicnews.com/?p=80662",
@@ -319,7 +314,12 @@
       "https://www.cicnews.com/?p=83199",
       "https://www.cicnews.com/?p=83186",
       "https://www.cicnews.com/?p=83215",
-      "https://www.cicnews.com/?p=83208"
+      "https://www.cicnews.com/?p=83208",
+      "https://www.cicnews.com/?p=83251",
+      "https://www.cicnews.com/?p=83236",
+      "https://www.cicnews.com/?p=82938",
+      "https://www.cicnews.com/?p=83229",
+      "https://www.cicnews.com/?p=83223"
     ]
   },
   "parliament": {
@@ -340,6 +340,6 @@
     }
   },
   "processingTimes": {
-    "lastHash": "297c639714d2ea7460713587e339c24727254c47552bae8425b97420388a7473"
+    "lastHash": "502912e492c28e703c393ebc28c0713d934c432d86a43bb33112530e3d89ca08"
   }
 }
