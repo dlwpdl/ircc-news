@@ -121,9 +121,6 @@
   },
   "cicNews": {
     "seenIds": [
-      "https://www.cicnews.com/?p=81284",
-      "https://www.cicnews.com/?p=81246",
-      "https://www.cicnews.com/?p=81241",
       "https://www.cicnews.com/?p=81360",
       "https://www.cicnews.com/?p=81370",
       "https://www.cicnews.com/?p=81365",
@@ -320,7 +317,10 @@
       "https://www.cicnews.com/?p=83771",
       "https://www.cicnews.com/?p=83752",
       "https://www.cicnews.com/?p=83799",
-      "https://www.cicnews.com/?p=83702"
+      "https://www.cicnews.com/?p=83702",
+      "https://www.cicnews.com/?p=83836",
+      "https://www.cicnews.com/?p=83811",
+      "https://www.cicnews.com/?p=83663"
     ]
   },
   "parliament": {
